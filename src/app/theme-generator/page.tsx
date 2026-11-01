@@ -164,14 +164,14 @@ SEE OTHERWISE.`;
             alt<span className="text-[#ff2400]">:</span>frame
           </div>
           <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-black/55">
-            START HERE / 03 OCT 2026
+            PHOTOWALK #5 / 07 NOV 2026
           </div>
         </header>
 
         <div className="grid grid-cols-2 gap-px border-x border-b border-black/15 bg-black/15 sm:grid-cols-5">
           <div className="bg-[#f2efe8] px-4 py-4">
             <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-black/45">DATE</p>
-            <p className="mt-1 font-mono text-[11px] font-bold uppercase tracking-[0.12em]">SAT · 03 OCT</p>
+            <p className="mt-1 font-mono text-[11px] font-bold uppercase tracking-[0.12em]">SAT · 07 NOV</p>
           </div>
           <div className="bg-[#f2efe8] px-4 py-4">
             <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-black/45">MEET</p>
@@ -215,7 +215,7 @@ SEE OTHERWISE.`;
         <div className="grid flex-1 items-center gap-12 py-14 lg:grid-cols-[0.75fr_1.25fr] lg:py-20">
           <div>
             <p className="mb-4 font-mono text-[11px] uppercase tracking-[0.24em] text-[#ff2400]">
-              ALT:FRAME / PHOTOWALK · BUCHAREST
+              ALT:FRAME / PHOTOWALK #5 · BUCHAREST
             </p>
             <h1 className="font-display max-w-xl text-[clamp(3.4rem,9vw,7.8rem)] uppercase leading-[0.84] tracking-[-0.065em]">
               YOUR THEME
