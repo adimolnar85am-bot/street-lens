@@ -203,7 +203,7 @@ SEE OTHERWISE.`;
             <p className="mt-1 font-mono text-[11px] font-bold uppercase tracking-[0.12em]">INSTAGRAM GROUP</p>
           </div>
           <a
-            href="https://ig.me/j/JuWMe13s5OJo8rD4/"
+            href="https://ig.me/j/vk2aDxtAUGBMp47q/"
             target="_blank"
             rel="noreferrer"
             className="mt-3 inline-flex items-center gap-2 border border-[#f2efe8] px-4 py-2 font-mono text-[10px] font-bold uppercase tracking-[0.16em] transition hover:bg-[#ff2400] hover:border-[#ff2400] sm:mt-0"
